@@ -1,0 +1,14 @@
+.big-container {
+  display: flex;
+}
+
+.top-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.right-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
